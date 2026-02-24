@@ -1,0 +1,19 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Ignore Virtual Environments
+venv/
+env/
+.env
+
+# SECURITY: Ignore Generated Keys and Signatures
+# We do NOT want to publish private keys or test signatures
+keys/
+signed_docs/
+*.pem
+*.sig
+
+# Ignore IDE specific settings
+.vscode/
+.idea/
